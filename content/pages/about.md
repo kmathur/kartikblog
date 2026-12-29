@@ -6,9 +6,15 @@ url: ''
 
 ## About me
 
-For the past year, I have started a new habit of ~30 mins writing with my morning coffee. I write about my day's plan, things bothering me and my view on certain topics. This blog is a collection of some of those writings. It has been extremely therapeutic and now I look forward to this part of my day.
+For the past year, I have spent about 30 minutes every morning writing with my coffee: the day's plan, what is bothering me, what I think about something. It has been therapeutic, and I now look forward to it every day. This blog is a collection of that writing.
 
-My daughter just turned 5, and I just turned 40. Both feel like big milestones.
+If you're reading this, you probably know me, though maybe not as well as either of us would like. I'm an introvert. Finding the time and the words to say what I really feel is hard, so it often goes unsaid. This is where I'm going to say it.
+
+It is long overdue. I turned 40 this year and my daughter turned five. We are both about to grow in new ways, and I want each of us to build strong opinions of our own. AI will keep taking up more of our time and our thinking, and I'd like one place where my thoughts are still plainly mine.
+
+I'll write about books, movies, music, and whatever else catches my interest. I'll share my opinions, my vulnerabilities, and my wishes for myself and for the world. I may be wrong about some of it. Tell me when you think I am.
+
+And to my daughter, whenever you find this: I wrote these so you could see life from where I stood, and know your father a little better than I managed to tell you out loud.
 
 ## My Journey
 
