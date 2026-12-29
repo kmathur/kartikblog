@@ -6,13 +6,9 @@ url: ''
 
 ## About me
 
-I’m Kartik Mathur. I grew up in a small town in India, spending most of my time obsessing over cricket and wondering how the world works. That curiosity has stayed with me. When I am not working, I enjoy reading and spending time at the piano, usually figuring things out one note at a time.
+For the past year, I have started a new habit of ~30 mins writing with my morning coffee. I write about my day's plan, things bothering me and my view on certain topics. This blog is a collection of some of those writings. It has been extremely therapeutic and now I look forward to this part of my day.
 
-Currently, I am a Director of Engineering at Snorkel AI, where I lead teams building and scaling the AI infrastructure behind the Snorkelflow labeling platform and Expert Data services. The focus sits at the intersection of LLM deployments, evaluations, and AI infrastructure production challenges.
-
-Before Snorkel, I was at Domino Data Lab, where I led the model deployment and model registry teams for the Domino machine learning platform. Prior to that, I spent several years at Hewlett Packard Enterprise, where I led the inception, development, and scaling of the Model training and deployment initiatives on the HPE Ezmeral Software Platform.
-
-During that time, I co created the open source KubeDirector project, which was designed to support stateful machine learning applications on Kubernetes. That work was recognized by the broader cloud native community, including an invited talk at the Cloud Native Computing Foundation on building dynamic machine learning pipelines with KubeDirector
+My daughter just turned 5, and I just turned 40. Both feel like big milestones.
 
 ## My Journey
 
