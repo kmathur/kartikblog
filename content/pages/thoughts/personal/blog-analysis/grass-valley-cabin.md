@@ -13,9 +13,11 @@ Beyond the towns, at the end of a quiet road, a small cabin sits among the trees
 
 Silence was the first thing I noticed. In the beginning it felt almost loud, the way a room does just after the music stops. After a while I stopped noticing it and started resting in it.
 
-<!-- photo: the tiny home -->
+![Morning light by the cabin window](../../../../images/blog-analysis/grass-valley-window.jpg)
 
 The days found their own shape. I cleared a little work and a few tasks I had been carrying around. I wandered through the bookstores in town and read for hours. I walked and hiked in the cold, clean air. I found new music and played it on a loop. And I wrote, more than I have in years, the kind of creative writing I kept pushing to some later date.
+
+![A walk with Freddie on a trail through the pines](../../../../images/blog-analysis/grass-valley-walk.jpg)
 
 Loose as the days were, they still had discipline. I didn't drink, and I found I didn't need to: simple food and my own company were enough to unwind. I barely spoke to anyone, I stayed away from the endless scroll, and when my mind tried to run its usual worried circles, I let them pass.
 
