@@ -1,10 +1,10 @@
-Title: About me
+Title: Start here
 Date: 2024-01-01
 Modified: 2024-01-01
 save_as: index.html
 url: ''
 
-## About me
+## Start here
 
 For the past year, I have tried to make some time to write with my morning coffee, sorting through the day ahead, whatever is bothering me, and what I really think about things. It has been therapeutic, and it's now a part of the day I look forward to. This blog is a collection of those mornings.
 

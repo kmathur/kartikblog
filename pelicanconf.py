@@ -49,7 +49,7 @@ MAIN_MENU = True
 SITETITLE_AS_BRAND = False
 # Navigation: prefix with SITEURL so links work on GitHub Pages (project subpath) and locally
 MENUITEMS = (
-    ('About', f"{SITEURL}/"),
+    ('Start here', f"{SITEURL}/"),
     ('Blogs', f"{SITEURL}/thoughts/personal/blog-analysis/"),
     ('Recommendations', f"{SITEURL}/thoughts/personal/recommendations/"),
     ('Technology', f"{SITEURL}/thoughts/tech/"),
