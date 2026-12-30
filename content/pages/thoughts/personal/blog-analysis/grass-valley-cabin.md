@@ -1,9 +1,9 @@
-Title: In My Own Company: My Solo Trip to Grass Valley
+Title: My Solo Trip to Grass Valley
 Date: 2026-11-23
 Modified: 2026-11-23
 Category: Personal
 
-# In My Own Company: My Solo Trip to Grass Valley
+# My Solo Trip to Grass Valley
 
 Grass Valley lies in the western foothills of the Sierra Nevada, about an hour northeast of Sacramento, where the flat Central Valley begins to rise into pine and oak. This is Gold Country. Highway 49 threads through old mining towns, Nevada City is four miles up the road, and the Yuba River runs through the canyons to the north. At around 2,500 feet, the air is cooler and the trees are taller than anything in the valley below.
 
