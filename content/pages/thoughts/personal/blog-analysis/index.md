@@ -6,6 +6,9 @@ Modified: 2024-01-01
 
 *Random musing and my commentary on various topics*
 
+Dec 31, 2026
+**[The sixth-largest economy and not one global brand](/kartikblog/thoughts/personal/blog-analysis/indian-global-brands/)**
+
 Nov 23, 2026
 **[My Solo Trip to Grass Valley](/kartikblog/thoughts/personal/blog-analysis/grass-valley-cabin/)**
 
